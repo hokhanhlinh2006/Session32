@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "Họ và tên": "Nguyễn Văn Nam",
+      "Giới tính": "Nam",
+      "Ngày sinh": "20/03/2023",
+      "Địa chỉ": "Thanh Xuân,Hà Nội"
+    }
+  ]
+}
